@@ -1,36 +1,92 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nome do Projeto
 
-## Getting Started
+Descrição curta do projeto.
 
-First, run the development server:
+## Componentes e Serviços Utilizados
+
+- Veja a lista detalhada em [docs/componentes_servicos.md](docs/componentes_servicos.md)
+
+- Principais:
+  - Clerk (autenticação)
+  - shadcn/ui (componentes UI)
+  - Tailwind CSS (estilização)
+  - Neon (banco de dados PostgreSQL)
+  - Prisma (ORM)
+  - Next.js (framework)
+  - @clerk/themes (customização de temas Clerk)
+
+## Começando
+
+Instruções para rodar o projeto.
 
 ```bash
+# Clone o repositório
+git clone https://github.com/seuusuario/seurepositorio.git
+
+# Acesse a pasta do projeto
+cd seurepositorio
+
+# Instale as dependências
+npm install
+
+# Rode o projeto
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Acesse `http://localhost:3000` no seu navegador.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Estrutura de Pastas
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `docs/`: Documentação do projeto.
+- `src/`: Código fonte do projeto.
+- `public/`: Arquivos públicos (imagens, fontes, etc.).
+- `components/`: Componentes reutilizáveis.
+- `pages/`: Páginas do Next.js.
 
-## Learn More
+## Estilo
 
-To learn more about Next.js, take a look at the following resources:
+Estamos usando o Tailwind CSS para estilização. Consulte a [documentação do Tailwind](https://tailwindcss.com/docs) para mais informações.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Banco de Dados
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Estamos usando o Neon como banco de dados PostgreSQL. Veja a documentação em [docs/banco_de_dados.md](docs/banco_de_dados.md).
 
-## Deploy on Vercel
+## Autenticação
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+A autenticação é feita pelo Clerk. Veja como configurar em [docs/autenticacao.md](docs/autenticacao.md).
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Componentes da Interface
+
+Os componentes da interface são gerenciados pelo shadcn/ui. Consulte a [documentação do shadcn/ui](https://ui.shadcn.com/docs) para mais detalhes.
+
+## ORM
+
+O Prisma é usado como ORM. Veja como usá-lo em [docs/orm.md](docs/orm.md).
+
+## Framework
+
+Estamos usando o Next.js como framework. Consulte a [documentação do Next.js](https://nextjs.org/docs) para mais informações.
+
+## Scripts Úteis
+
+- `npm run dev`: Inicia o servidor em modo de desenvolvimento.
+- `npm run build`: Cria uma versão para produção.
+- `npm run start`: Inicia o servidor em produção.
+
+## Contribuindo
+
+Instruções para contribuir com o projeto.
+
+1. Faça um fork deste repositório.
+2. Crie uma nova branch: `git checkout -b minha-feature`.
+3. Faça suas alterações e commit: `git commit -m 'Minha nova feature'`.
+4. Envie para o seu fork: `git push origin minha-feature`.
+5. Abra um Pull Request.
+
+## Licença
+
+Este projeto está licenciado sob a licença XYZ. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+
+---
+
+Lembre-se de manter este README atualizado conforme o projeto evolui.
