@@ -6,7 +6,7 @@
   - Gerenciamento de autenticação e usuários.
   - Versão: 5.7.5
   - Docs: https://clerk.com/docs
-- **@clerk/themes** 
+- **@clerk/themes**
   - Customização de temas Clerk
   - Versão: 2.1.37
   - Docs: https://clerk.com/docs/themes
