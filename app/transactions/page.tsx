@@ -1,7 +1,5 @@
-const Transactions = () => {
-    return <h1>Transactions Page</h1>;
-  };
-  
-  export default Transactions;
-  
-  //# sourceMappingURL=page.js.map
+const TransactionsPage = () => {
+  return <h1>Transactions Page</h1>;
+};
+
+export default TransactionsPage;
